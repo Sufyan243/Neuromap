@@ -1,0 +1,12 @@
+
+.root {
+    -fx-background-color: #0f0c29;
+    -fx-text-fill: #f72585;
+}
+.label {
+    -fx-text-fill: #f72585;
+}
+.text-field {
+    -fx-text-fill: #f72585;
+    -fx-background-color: #2a0845;
+}

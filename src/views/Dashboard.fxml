@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controllers.DashboardController" spacing="10" padding="10">
+    <Label text="Your Maps:"/>
+    <ListView fx:id="ownedMapsListView" prefHeight="150"/>
+
+    <Label text="Shared with You:"/>
+    <ListView fx:id="sharedMapsListView" prefHeight="150"/>
+
+<Button fx:id="shareMapButton" text="Share Map" disable="true" />
+</VBox>

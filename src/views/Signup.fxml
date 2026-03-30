@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controllers.SignupController"
+            prefWidth="600" prefHeight="400"
+            style="-fx-background-color: linear-gradient(to bottom right, #0f0c29, #302b63, #24243e);">
+
+    <VBox alignment="CENTER" spacing="15" layoutX="150" layoutY="90"
+          prefWidth="300" prefHeight="300">
+
+        <Label text="Create Account"
+               textFill="#ff2e63"
+               style="-fx-font-family: 'Montserrat'; -fx-font-size: 28px; -fx-font-weight: bold;" />
+
+        <TextField fx:id="usernameField" promptText="Username"
+                   style="-fx-background-color: transparent;
+                          -fx-border-color: #08d9d6;
+                          -fx-border-radius: 10;
+                          -fx-padding: 10;
+                          -fx-text-fill: white;
+                          -fx-font-family: 'JetBrains Mono';" />
+
+        <!-- Email field added -->
+        <TextField fx:id="emailField" promptText="Email"
+                   style="-fx-background-color: transparent;
+                          -fx-border-color: #08d9d6;
+                          -fx-border-radius: 10;
+                          -fx-padding: 10;
+                          -fx-text-fill: white;
+                          -fx-font-family: 'JetBrains Mono';" />
+
+        <PasswordField fx:id="passwordField" promptText="Password"
+                       style="-fx-background-color: transparent;
+                              -fx-border-color: #08d9d6;
+                              -fx-border-radius: 10;
+                              -fx-padding: 10;
+                              -fx-text-fill: white;
+                              -fx-font-family: 'JetBrains Mono';" />
+
+        <Button text="Sign Up" onAction="#handleSignup"
+                style="-fx-background-color: #08d9d6;
+                       -fx-text-fill: white;
+                       -fx-font-size: 16px;
+                       -fx-font-family: 'JetBrains Mono';
+                       -fx-font-weight: bold;
+                       -fx-background-radius: 20;
+                       -fx-cursor: hand;
+                       -fx-padding: 10 20;" />
+
+        <Label fx:id="errorLabel" textFill="#ff2e63"
+               style="-fx-font-family: 'JetBrains Mono'; -fx-font-size: 14px;" />
+
+    </VBox>
+</AnchorPane>

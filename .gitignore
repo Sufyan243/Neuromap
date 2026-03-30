@@ -1,0 +1,22 @@
+# Build output
+build/
+dist/
+
+# NetBeans private config (machine-specific paths)
+nbproject/private/
+
+# Compiled classes
+*.class
+*.jar
+
+# Database (contains user data)
+src/db/*.db
+db/*.db
+
+# Autosave (binary serialised state)
+autosave.ser
+nodes.dat
+
+# OS
+Thumbs.db
+.DS_Store
